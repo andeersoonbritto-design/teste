@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site no Vercel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn:hover {
+            background: #ff5252;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 50px;
+        }
+
+        .feature {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        .feature h3 {
+            margin-bottom: 15px;
+            color: #ffd700;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Site Hospedado no Vercel!</h1>
+        <p>Parabéns! Seu site está funcionando perfeitamente.</p>
+        <p>Este é um exemplo de site estático HTML/CSS/JS.</p>
+        
+        <a href="#" class="btn" onclick="mostrarMensagem()">Clique Aqui!</a>
+
+        <div class="features">
+            <div class="feature">
+                <h3>⭐ Responsivo</h3>
+                <p>Funciona em celulares, tablets e computadores</p>
+            </div>
+            <div class="feature">
+                <h3>⚡ Rápido</h3>
+                <p>Hospedado na Vercel com alta performance</p>
+            </div>
+            <div class="feature">
+                <h3>🎨 Moderno</h3>
+                <p>Design atualizado e atraente</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function mostrarMensagem() {
+            alert('🎉 Site funcionando perfeitamente no Vercel!');
+        }
+
+        // Efeito de digitação no título
+        const titulo = document.querySelector('h1');
+        const textoOriginal = titulo.textContent;
+        titulo.textContent = '';
+        
+        let i = 0;
+        function digitar() {
+            if (i < textoOriginal.length) {
+                titulo.textContent += textoOriginal.charAt(i);
+                i++;
+                setTimeout(digitar, 100);
+            }
+        }
+        
+        // Inicia o efeito quando a página carrega
+        window.onload = digitar;
+    </script>
+</body>
+</html>
